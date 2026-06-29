@@ -38,7 +38,7 @@ a,a:hover{
 /* header section style end */
 /* banner section style start */
 #bannerPart{
-    background: url('/images/bannerImages.png');
+    background: url('/images/cleanImage.png');
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
