@@ -1,0 +1,318 @@
+/* all common css start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+a,a:hover{
+    text-decoration: none;
+}
+/* all common css end */
+
+/* header section style start */
+#headerPart{
+    padding: 18px 0;
+}
+.collapse ul li {
+    padding-right: 22px;
+    color: #4D4D4D;
+}
+.collapse ul li a:hover{
+    color: #36B864;
+    transition: .4s;
+}
+.headerBtn a{
+    background: #36B864;
+    color: #FFFFFF;
+    border-radius: 4.5px;
+    padding: 9px 24px;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+/* header section style end */
+/* banner section style start */
+#bannerPart{
+    background: url("/images/bannerImages.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 750px;
+}
+.bannerText h6{
+    color: #111D15;
+    font-weight: 500;
+    font-size: 15px;
+    padding-top: 78px;
+}
+.bannerText h1{
+    color: #111D15;
+    font-weight: 700;
+    font-size: 39px;
+    line-height: 115%;
+    width: 458px;
+    padding: 10px 0 18px 0;
+}
+.bannerText p{
+    color: #666666;
+    font-weight: 400;
+    font-size: 13.5;
+    line-height: 22.5px;
+    width: 435px;
+    padding-bottom: 30px;
+}
+.bannerBtn{
+    margin-bottom: 78px;
+}
+.bannerBtn a{
+    color: #111D15;
+    border: 1px solid #666666;
+    border-radius: 4.5px;
+    font-weight: 600;
+    font-size: 12px;
+    padding: 13px 24px;  
+}
+.bannerBtn a:hover{
+    background: #36B864;
+    color: #FFFFFF;
+}
+/* banner section style end */
+/* card section style start */
+#cardPart{
+    margin-top: 112.5px;
+    margin-bottom: 79px;
+}
+.cardTextLeft h2{
+    color: #111D15;
+    font-size: 33px;
+    font-weight: 600;
+    width: 402px;
+    line-height:120% ;
+}
+.cardTextRight h3{
+     color: #111D15;
+    font-size: 15px;
+    font-weight: 600;
+    padding-bottom: 9px;
+}
+.cardTextRight p{
+     color: #111D15;
+    font-size: 12px;
+    line-height: 150%;
+    width: 325px;
+}
+hr{
+    color: #83A790;
+}
+.cardImages img{
+    width: 410px;
+    height: 275px;
+    margin-top: 30px;
+}
+.cardImages h3{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 120%;
+    color: #111D15;
+    padding: 18px 0;
+}
+.cardImages p{
+    font-size: 12px;
+    line-height: 150%;
+    color: #666666;
+    width: 260px;
+    padding-bottom: 18px;
+}
+.cardImages a{
+    padding: 9px 15px;
+    border-radius: 4.5px;
+    border: 1px solid #666666;
+    font-size: 12px;
+    color: #111D15;
+    
+}
+.cardImages a:hover{
+    color: #FFFFFF;
+    background: #36B864;
+    transition: 0.3s;
+}
+
+/* card section style end */
+/* quote section style start */
+#quotePart{
+    margin: 60px;
+    
+}
+.quoteText h6{
+    color: #111D15;
+    font-size: 12px;
+    line-height: 120%;
+    font-family: "Inter", sans-serif;
+    padding-top: 92.13px;
+}
+.quoteText h2{
+    width: 500px;
+    color: #111D15;
+    font-size: 33px;
+    font-weight: 600;
+    line-height: 120%;
+    font-family: "Inter", sans-serif;
+    padding-top: 18px;
+    padding-bottom: 24px;
+}
+.quoteText p{
+    width: 400px;
+    color: #666666;
+    font-size: 15px;
+    line-height: 22.5px;
+    line-height: 130%;
+    padding-bottom: 39px;
+}
+.quoteBtn a{
+    color: #FFFFFF;
+    background: #36B864;
+    padding: 13px 27px;
+    border-radius: 4.5px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+.quoteImage{
+    width: 359px;
+    display: flex;
+    position: relative;
+    padding-right: 625px;
+}
+.quoteImageOne img{
+    position: absolute;
+    right: 0%;
+    transform: translateY(0%);
+    width: 327px;
+    height: 320px;
+    padding-top: 56px;
+}
+.quoteImageTwo img{
+    position: absolute;
+    left: 34%;
+    transform: translateY(80%);
+    width: 204px;
+    height: 200px;
+}
+
+/* quote section style end */
+/* team section style start */
+#teamPart{
+    margin: 57px;
+}
+.teamTextleft h3{
+    color: #111D15;
+    font-weight: 600;
+    font-size: 33px;
+    line-height: 120%;
+    width: 450px;
+    padding-bottom: 30px;
+}
+.teamTextRight h5{
+    color: #111D15;
+    font-weight: 600;
+    font-size: 15;
+    width: 336px;
+    padding-bottom: 10px;
+}
+.teamTextRight p{
+    color: #666666;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    width: 336px;
+    padding-bottom: 76px;
+}
+hr{
+    color: #83A790;  
+}
+.card{
+    width: 410px;
+    height: 518px;
+    border-radius: 22px;
+    border: none;
+    margin-top: 30px;
+}
+.card:hover{
+    border: 1px solid #83A790;
+    box-shadow: 0px 4.8px 240px 0px rgba(0, 0, 0, 0.3);
+}
+.cardText{
+    padding-left: 20px;
+}
+.cardText h4{
+    color: #111D15;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 120%;
+    padding-top: 18px;
+    padding-bottom: 10px;
+}
+.cardText a{
+    color: #FF9800;
+    padding-bottom: 12px;
+}
+.cardText p{
+    color:#666666;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    width: 224px;
+    padding-bottom: 15px; 
+}
+.teamLogo a{
+    color: #111D15;
+    padding-left: 20px; 
+}
+/* team section style end */
+/* about section style start */
+#aboutPart{
+
+}
+.aboutImage{
+    width: 359px;
+    display: flex;
+    position: relative;
+    padding-right: 625px;
+}
+.aboutImageOne img{
+    position: absolute;
+    left: 0%;
+    transform: translateY(0%);
+    width: 327px;
+    height: 350px;
+    padding-top: 56px;
+}
+.aboutImageTwo img{
+    position: absolute;
+    left: 41%;
+    transform: translateY(100%);
+    width: 204px;
+    height: 203px;
+}
+.aboutText h2{
+    border:1px solid red ;
+    color: #111D15;
+    font-weight: 600;
+    font-size: 33px;
+    line-height: 120%;
+    width: 295px;
+    text-align: start;
+    height: 133px;
+}
+.aboutText {
+    
+}
+/* about section style end */
+/* header section style start */
+
+/* header section style end */
